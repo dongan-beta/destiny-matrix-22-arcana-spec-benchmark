@@ -1,0 +1,309 @@
+{
+  "start": "1950-01-01",
+  "end": "2024-12-31",
+  "days": 27394,
+  "centers": [
+    {
+      "center": 3,
+      "days": 1516
+    },
+    {
+      "center": 4,
+      "days": 1925
+    },
+    {
+      "center": 5,
+      "days": 2939
+    },
+    {
+      "center": 6,
+      "days": 3046
+    },
+    {
+      "center": 7,
+      "days": 2989
+    },
+    {
+      "center": 8,
+      "days": 3045
+    },
+    {
+      "center": 9,
+      "days": 2950
+    },
+    {
+      "center": 10,
+      "days": 3042
+    },
+    {
+      "center": 11,
+      "days": 2902
+    },
+    {
+      "center": 12,
+      "days": 1526
+    },
+    {
+      "center": 13,
+      "days": 916
+    },
+    {
+      "center": 14,
+      "days": 101
+    },
+    {
+      "center": 16,
+      "days": 53
+    },
+    {
+      "center": 18,
+      "days": 94
+    },
+    {
+      "center": 20,
+      "days": 144
+    },
+    {
+      "center": 22,
+      "days": 206
+    }
+  ],
+  "tails": [
+    {
+      "tail": "3-7-22",
+      "days": 940,
+      "first_date": "1950-01-06",
+      "theoretical_sums": [
+        22
+      ]
+    },
+    {
+      "tail": "3-13-10",
+      "days": 144,
+      "first_date": "1958-01-04",
+      "theoretical_sums": [
+        10
+      ]
+    },
+    {
+      "tail": "3-22-19",
+      "days": 834,
+      "first_date": "1950-01-03",
+      "theoretical_sums": [
+        19
+      ]
+    },
+    {
+      "tail": "6-5-17",
+      "days": 707,
+      "first_date": "1950-01-01",
+      "theoretical_sums": [
+        17
+      ]
+    },
+    {
+      "tail": "6-8-20",
+      "days": 877,
+      "first_date": "1950-01-04",
+      "theoretical_sums": [
+        20
+      ]
+    },
+    {
+      "tail": "6-14-8",
+      "days": 53,
+      "first_date": "1958-01-02",
+      "theoretical_sums": [
+        8
+      ]
+    },
+    {
+      "tail": "6-17-11",
+      "days": 1122,
+      "first_date": "1950-01-22",
+      "theoretical_sums": [
+        11,
+        38,
+        47,
+        56
+      ]
+    },
+    {
+      "tail": "6-20-14",
+      "days": 450,
+      "first_date": "1958-01-08",
+      "theoretical_sums": [
+        14
+      ]
+    },
+    {
+      "tail": "9-3-21",
+      "days": 913,
+      "first_date": "1950-01-05",
+      "theoretical_sums": [
+        21
+      ]
+    },
+    {
+      "tail": "9-9-18",
+      "days": 773,
+      "first_date": "1950-01-02",
+      "theoretical_sums": [
+        18
+      ]
+    },
+    {
+      "tail": "9-12-3",
+      "days": 1043,
+      "first_date": "1950-01-14",
+      "theoretical_sums": [
+        3,
+        30
+      ]
+    },
+    {
+      "tail": "9-15-6",
+      "days": 980,
+      "first_date": "1950-01-08",
+      "theoretical_sums": [
+        24
+      ]
+    },
+    {
+      "tail": "9-18-9",
+      "days": 94,
+      "first_date": "1958-01-03",
+      "theoretical_sums": [
+        9
+      ]
+    },
+    {
+      "tail": "12-16-4",
+      "days": 1584,
+      "first_date": "1950-01-15",
+      "theoretical_sums": [
+        4,
+        31,
+        40
+      ]
+    },
+    {
+      "tail": "12-19-7",
+      "days": 2317,
+      "first_date": "1950-01-09",
+      "theoretical_sums": [
+        25,
+        34,
+        43
+      ]
+    },
+    {
+      "tail": "15-5-8",
+      "days": 2282,
+      "first_date": "1950-01-10",
+      "theoretical_sums": [
+        26,
+        35,
+        44,
+        53
+      ]
+    },
+    {
+      "tail": "15-8-11",
+      "days": 1048,
+      "first_date": "1950-01-13",
+      "theoretical_sums": [
+        29
+      ]
+    },
+    {
+      "tail": "15-20-5",
+      "days": 2592,
+      "first_date": "1950-01-07",
+      "theoretical_sums": [
+        5,
+        23,
+        32,
+        41,
+        50
+      ]
+    },
+    {
+      "tail": "18-3-12",
+      "days": 1090,
+      "first_date": "1950-02-22",
+      "theoretical_sums": [
+        12,
+        39,
+        48
+      ]
+    },
+    {
+      "tail": "18-6-6",
+      "days": 1526,
+      "first_date": "1950-01-17",
+      "theoretical_sums": [
+        6,
+        33,
+        42,
+        51
+      ]
+    },
+    {
+      "tail": "18-6-15",
+      "days": 536,
+      "first_date": "1958-01-09",
+      "theoretical_sums": [
+        15
+      ]
+    },
+    {
+      "tail": "18-9-9",
+      "days": 2177,
+      "first_date": "1950-01-11",
+      "theoretical_sums": [
+        27,
+        36,
+        45,
+        54
+      ]
+    },
+    {
+      "tail": "21-4-10",
+      "days": 2068,
+      "first_date": "1950-01-12",
+      "theoretical_sums": [
+        28,
+        37,
+        46,
+        55
+      ]
+    },
+    {
+      "tail": "21-7-13",
+      "days": 521,
+      "first_date": "1950-12-22",
+      "theoretical_sums": [
+        13,
+        49
+      ]
+    },
+    {
+      "tail": "21-10-7",
+      "days": 101,
+      "first_date": "1953-12-22",
+      "theoretical_sums": [
+        7,
+        52
+      ]
+    },
+    {
+      "tail": "21-10-16",
+      "days": 622,
+      "first_date": "1958-01-10",
+      "theoretical_sums": [
+        16
+      ]
+    }
+  ]
+}
